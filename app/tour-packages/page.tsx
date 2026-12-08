@@ -152,10 +152,10 @@ export default function TourPackagesPage() {
         </a>
       </section>
 
-      <footer className="bg-[#073b75] px-6 py-7 text-center text-sm text-blue-100">
-        © {new Date().getFullYear()} Discovery Odyssey Travel Group.
-        All Rights Reserved.
-      </footer>
+      
+<footer className="bg-[#073b75] px-6 py-7 text-center text-sm text-blue-100">
+  © 2026 Discovery Odyssey Travel Group. All Rights Reserved.
+</footer>
     </main>
   );
 }
